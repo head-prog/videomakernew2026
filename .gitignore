@@ -1,0 +1,36 @@
+# Test and render artifacts
+test folder/
+tmp-render/
+output-test.mp4
+test-render.mjs
+
+# Archives
+files.zip
+video-maker-frontend.zip
+"md files.zip"
+
+# Frontend dependencies and build
+video-maker-frontend/node_modules/
+video-maker-frontend/.next/
+video-maker-frontend/out/
+video-maker-frontend/build/
+
+# Env files (secrets)
+video-maker-frontend/.env
+video-maker-frontend/.env.local
+video-maker-frontend/.env.development.local
+video-maker-frontend/.env.test.local
+video-maker-frontend/.env.production.local
+
+# Debug logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# TypeScript
+video-maker-frontend/*.tsbuildinfo
+video-maker-frontend/next-env.d.ts
